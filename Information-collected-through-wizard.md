@@ -70,3 +70,38 @@
     * technique `technique` is a property of `DatasetVersion`
     * keywordsIntro (wizard text)
     * keywords `keywords` is property of `DatasetVersion`)
+
+
+## Controlled terms that are included in various places:
+* PreparationType
+* Technique
+* ContributionType
+* ExperimentalApproach
+* SemanticDataType
+
+Todo: Add controlled terms for study target:
+*     /controlledTerms/SubcellularEntity
+*     /controlledTerms/Handedness
+*     /controlledTerms/GustatoryStimulusType
+*     /controlledTerms/BreedingType
+*     /controlledTerms/Species
+*     /controlledTerms/MolecularEntity
+*     /controlledTerms/Organ
+*     /controlledTerms/ElectricalStimulusType
+*     /controlledTerms/VisualStimulusType
+*     /controlledTerms/BiologicalOrder
+*     /controlledTerms/TermSuggestion
+*     /controlledTerms/BiologicalSex
+*     /controlledTerms/Disease
+*     /controlledTerms/TactileStimulusType
+*     /controlledTerms/OpticalStimulusType
+*     /controlledTerms/DiseaseModel
+*     /controlledTerms/UBERONParcellation
+*     /controlledTerms/GeneticStrainType
+*     /controlledTerms/AuditoryStimulusType
+*     /controlledTerms/CellCultureType
+*     /controlledTerms/CellType
+*     /controlledTerms/OlfactoryStimulusType
+*     /sands/CustomAnatomicalEntity
+*     /sands/ParcellationEntity
+*     /sands/ParcellationEntityVersion
