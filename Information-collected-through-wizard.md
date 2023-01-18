@@ -17,7 +17,7 @@
   * ~~summary~~ ( get from Data Descriptor)
 
 ### datasetinfo (Page 2)
-  * ?? dataType `dataType` is property of `DatasetVersion`. should be a controlledTerm, `SemanticDataType` ??  
+  * dataType `dataType` is property of `DatasetVersion`. should be a controlledTerm, `SemanticDataType`
   * ~~sharedAlready~~
     * ~~sharedAlready~~
     * ~~DOI~~
