@@ -7,7 +7,7 @@
   * affiliation
   * email
   * orcid
-* ?? contactperson (openMINDS `Person`, property of ??)
+* contactperson (openMINDS `Person`, but not a property of any openMINDS schema. This is just used for correspondence)
   * contactinfo
     * firstName
     * lastName
@@ -25,9 +25,9 @@
     * ~~versions~~ (Curation Request)
     * ~~versionDOI~~ (Curation Request)
     * ~~versionInnovation~~ (Curation Request)
-  * ?? dataCollection ??
-  * ?? embargo ??
-    * ?? embargo ??
+  * ~~dataCollection~~
+  * embargo 
+    * embargo `accessibility` is property of `DatasetVersion`. Embargo true|false maps to "under embargo" or "free access".
     * releaseDate `releaseDate` is property of `DatasetVersion`
   * license `license` is property of `DatasetVersion`
 
@@ -42,7 +42,7 @@
     * grantID `awardNumber` is property of `Funding`.
 
 ### contributors (Page 4)
-  * ?? contributors (`Person`) author in datasetVersion ??
+  * contributors (`Person`) `author` is property of `dataset` unless specific for one dataset version
     * firstName - `givenName` is property of `Person`
     * lastName - `familyName` is property of `Person`
     * orcid - `digitalIdentifier` is property of `Person`
@@ -56,8 +56,8 @@
     * affiliation - `affiliation` is property of `Person` is a property of `Contribution`
     * contributionType - `contributionType` is a property of `Contribution`
   * publications `relatedPublication` is property of `DatasetVersion`.
-    * ?? pubTitle ??
-    * ?? pubURL ??
+    * pubTitle - not in KG
+    * pubURL - `relatedPublication` is property of `DatasetVersion`. This is DOI, not URL
 
 ### experiment (Page 5)
   * subjectExpMetadata (form object)
