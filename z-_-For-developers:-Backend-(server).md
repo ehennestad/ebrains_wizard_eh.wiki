@@ -25,6 +25,6 @@ Note for mac users: if you are using zsh ("Z shell") and not bash, use `.zshrc` 
   - Run `npm run dev` to work on frontend
 
 ## Creating Docker Image and deploying on OpenShift
-See [Deploy app from docker image on open shift - EBRAINS Wiki](https://wiki.ebrains.eu/bin/view/Collabs/kubernetes/openshift/deploy%20an%20app%20from%20a%20docker%20image/)]
+See [Deploy app from docker image on open shift - EBRAINS Wiki](https://wiki.ebrains.eu/bin/view/Collabs/kubernetes/openshift/deploy%20an%20app%20from%20a%20docker%20image/)
 
 Note: Use node:16 instead of node:18
