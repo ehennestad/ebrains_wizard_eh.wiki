@@ -44,15 +44,16 @@ To run, use the following command:
 `docker run -it -d -P --name wizard --env OIDC_CLIENT_SECRET=$OIDC_CLIENT_SECRET <IMAGE ID>`
 
 To push to EBRAINS Docker registry
-
-`docker login docker-registry.ebrains.eu`
-
-`docker image tag <image id> docker-registry.ebrains.eu/<project_name>/<repository_name>:<tag>`
-
-`docker push docker-registry.ebrains.eu/<project_name>/<repository_name>:<tag>`
+```
+docker login docker-registry.ebrains.eu
+Username: <your username>
+Password: <your usertoken>
+docker image tag <image id> docker-registry.ebrains.eu/<project_name>/<repository_name>:<tag>
+docker push docker-registry.ebrains.eu/<project_name>/<repository_name>:<tag>
+```
 
 Example:
-
-`docker image tag ddb2fe9a8083 docker-registry.ebrains.eu/ebrains_wizard_test/wizard_dev:0.1.2`
-
-`docker push docker-registry.ebrains.eu/ebrains_wizard_test/wizard_dev:0.1.2`
+```
+docker image tag ddb2fe9a8083 docker-registry.ebrains.eu/ebrains_wizard_test/wizard_dev:0.1.2
+docker push docker-registry.ebrains.eu/ebrains_wizard_test/wizard_dev:0.1.2
+```
