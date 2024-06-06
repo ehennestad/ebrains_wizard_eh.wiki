@@ -1,0 +1,21 @@
+# Deploying on Rancher
+
+## Current projects
+There are two projects / namespaces on rancher:
+- metadata-wizard
+- metadata-wizard-dev
+
+### To create a new deployment
+- In the left side menu, got to **Workloads** -> **Deployments**
+- On the page that opens, press the blue **Create** button in the upper right corner
+- Select project, enter a name and an optional description
+- in the **container-0** tab, select **General** and enter the docker registry URL for the docker image under **Image**
+- in the **container-0** tab, select **General** and enter all the environment variables under **Environment Variables**. (See the [env template file](https://github.com/ehennestad/ebrains_wizard_eh/blob/dev/.env.template))
+- in the **container-0** tab, select **Resources** and add 4096 under **Memory Reservation** and **Memory Limit**
+
+### To create a new ingress (for accessing the app through the web / browser)
+- Edit the **Deployment** and add a **NodePort** under Networking
+- In the left side menu, got to **Service Discovery** -> **Ingresses**
+- On the page that opens, press the blue **Create** button in the upper right corner
+- Add a url under **Request Host** and select the nodeport option corresponding to the deployment in the **Target Service** dropdown. The target service should have been created after adding the NodePort in the first step
+- Update the **Default Backend** to also use the nodeport service
