@@ -6,6 +6,11 @@ This GitHub Actions workflow is triggered by a push to the `dev` branch. It perf
 2. Builds and pushes a Docker image to a specified container registry.
 3. Updates a Kubernetes deployment with the newly built Docker image.
 
+## Links
+- Harbor Docker Registry: https://docker-registry.ebrains.eu/harbor/
+- Rancher: https://rancher.tc.humanbrainproject.eu/
+
+
 ## Workflow YAML File
 
 Place the following YAML code in `.github/workflows/build-and-push-dev-image.yml` in your repository:
