@@ -1,10 +1,10 @@
 # Deploying on Rancher
+The EBRAINS metadata wizard is deployed on Kubernetes using the Rancher management platform. EBRAINS documentation for working with Kubernetes and Rancher is available in the [EBRAINS Handbook](https://handbook.ebrains.eu/docs/technical-deep-dive/engineering/devops-practices/kubernetes/)
 
-Official EBRAINS documentation page for creating a Rancher project is here: [EBRAINS Kubernetes Readme](https://wiki.ebrains.eu/bin/view/Collabs/migration-faq/EBRAINS%20Kubernetes%20README/
-)
+Within Rancher, the metadata wizard is located in the "curation-automation" project.
 
-## Current projects
-There are two projects / namespaces on rancher:
+## Namespaces for the Metadata Wizard
+There are two namespaces for the metadata wizard on rancher, one for production and one for development/feature testing:
 - metadata-wizard
 - metadata-wizard-dev
 
