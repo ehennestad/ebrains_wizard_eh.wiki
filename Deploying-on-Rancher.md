@@ -1,5 +1,8 @@
 # Deploying on Rancher
 
+Official EBRAINS documentation page for creating a Rancher project is here: [EBRAINS Kubernetes Readme](https://wiki.ebrains.eu/bin/view/Collabs/migration-faq/EBRAINS%20Kubernetes%20README/
+)
+
 ## Current projects
 There are two projects / namespaces on rancher:
 - metadata-wizard
