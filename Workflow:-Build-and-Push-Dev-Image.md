@@ -54,7 +54,7 @@ jobs:
 - Replace `docker-registry.example.com/your-namespace/your-image-name` with your Docker registry’s URL, namespace, and desired image name.
 
 ### Kubernetes Setup:
-- Add your [**kubeconfig file**](https://handbook.ebrains.eu/docs/technical-deep-dive/engineering/devops-practices/kubernetes/#how-tos) (encoded as Base64) as an Actions Secret in your GitHub repository using the name **KUBE_CONFIG** for the secret. You can find the kubeconfig file (a yaml file) on the top right button menu when you are logged in to Rancher and have selected the cluster where your namespace is located:
+- Add your [**kubeconfig file**](https://handbook.ebrains.eu/docs/technical-deep-dive/engineering/devops-practices/kubernetes/#how-tos) (encoded as Base64) as an Actions Secret in your GitHub repository using **KUBE_CONFIG** as the name for the secret. You can find the kubeconfig file (a yaml file) on the top right button menu when you are logged in to Rancher and have selected the cluster where your namespace is located:
 ![image](https://github.com/user-attachments/assets/ff2c52db-fd08-4ec4-9aba-b28c697ea027)
 
 
