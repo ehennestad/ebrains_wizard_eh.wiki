@@ -32,8 +32,8 @@ jobs:
       - name: Build and push Docker image to dev
         run: |
           echo ${{ secrets.DOCKER_PASSWORD }} | docker login -u ${{ secrets.DOCKER_USERNAME }} --password-stdin docker-registry.example.com
-          docker build -t docker-registry.example.com/your-namespace/your-image-name:${{ github.sha }} .
-          docker push docker-registry.example.com/your-namespace/your-image-name:${{ github.sha }}
+          docker build -t docker-registry.example.com/your-harbor-project-name/your-image-name:${{ github.sha }} .
+          docker push docker-registry.example.com/your-harbor-project-name/your-image-name:${{ github.sha }}
 
       - name: Write kubeconfig to file
         run: |
@@ -44,14 +44,16 @@ jobs:
         env: 
           KUBECONFIG: ${{ runner.temp }}/.kube/kubeconfig.yaml
         run: |
-          kubectl set image deployment/your-deployment-name container-0=docker-registry.example.com/your-namespace/your-image-name:${{ github.sha }} --namespace=your-namespace
+          kubectl set image deployment/your-deployment-name container-0=docker-registry.example.com/your-harbor-project-name/your-image-name:${{ github.sha }} --namespace=your-namespace
 ```
 
 ## Step-by-Step Configuration
 
 ### Docker Registry Setup:
 - **DOCKER_USERNAME** and **DOCKER_PASSWORD** secrets should be set in the repository's GitHub secrets.
-- Replace `docker-registry.example.com/your-namespace/your-image-name` with your Docker registry’s URL, namespace, and desired image name.
+- Replace `docker-registry.example.com/your-harbor-project-name/your-image-name` with your Docker registry’s URL, project name, and desired image name.
+
+**Note:** Make sure you have push access to the Harbor project you are pushing the image to.
 
 ### Kubernetes Setup:
 - Add your [**kubeconfig file**](https://handbook.ebrains.eu/docs/technical-deep-dive/engineering/devops-practices/kubernetes/#how-tos) (encoded as Base64) as an Actions Secret in your GitHub repository using **KUBE_CONFIG** as the name for the secret. You can find the kubeconfig file (a yaml file) on the top right button menu when you are logged in to Rancher and have selected the cluster where your namespace is located:
