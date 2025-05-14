@@ -17,8 +17,13 @@ There are two namespaces for the metadata wizard on rancher, one for production 
 - in the **container-0** tab, select **Resources** and add 4096 under **Memory Reservation** and **Memory Limit**
 
 ### To create a new ingress (for accessing the app through the web / browser)
-- Edit the **Deployment** and add a **NodePort** under Networking
+- Edit the **Deployment** (Workloads -> Deployments) and add a **NodePort** under Networking
+  - todo: add more details
 - In the left side menu, got to **Service Discovery** -> **Ingresses**
 - On the page that opens, press the blue **Create** button in the upper right corner
 - Add a url under **Request Host** and select the nodeport option corresponding to the deployment in the **Target Service** dropdown. The target service should have been created after adding the NodePort in the first step
 - Update the **Default Backend** to also use the nodeport service
+
+### To create a new certificate (needed for https://*, needed for login)
+- Create a new **Certificate** under **`More Resources`** &#8594; **`Cert Manager`** &#8594; **`Certificates`**
+- todo: add more details
